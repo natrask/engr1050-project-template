@@ -1,14 +1,14 @@
 # ENGR 1050 final project template
 
-A three-page project website you can copy, fill in, and publish for free with GitHub Pages. It's laid out to match the [final project rubric](https://natrask.github.io/engr1050-fall2026/NewMaterial/FinalProject/rubric.html):
+A three-page project website you can copy, fill in, and publish for free with GitHub Pages. The pages match the [final project rubric](https://natrask.github.io/engr1050-fall2026/NewMaterial/FinalProject/rubric.html):
 
 | Page | File | What goes on it |
 |---|---|---|
 | 1. Overview | `index.html` | Two bullets: your goal and what you achieved |
-| 2. Demonstration of components | `components.html` | Each component: what it is, plus photos and video of it working |
+| 2. Components | `components.html` | Each component: what it is, plus photos or video of it working |
 | 3. Final demo | `demo.html` | What the final demo should do, plus video of it doing it |
 
-**See the finished example:** <https://natrask.github.io/engr1050-project-template/>
+**See the example:** <https://natrask.github.io/engr1050-project-template/>
 
 The example is "Team Hover", built from the helicopter labs in class. Replace its content with yours.
 
@@ -22,38 +22,25 @@ One person in your group does this.
 4. Wait a minute or two, then refresh the Pages settings. A box appears saying **Your site is live at** followed by your address, for example `https://yourname.github.io/engr1050-final-project/`.
 5. Go to **Settings** → **Collaborators** → **Add people** and add your teammates so they can edit too.
 
-## What's in here
+## How to edit
 
-```
-index.html        Page 1: overview
-components.html   Page 2: one section per component
-demo.html         Page 3: final demo
-style.css         The whole look of the site. The THEME block at the top sets colors and fonts.
-media/            Photos and videos
-code/             Your code files, linked from the pages
-```
+Each page is a short HTML file. Open one on GitHub and click the pencil icon to edit it in your browser. Copy the pattern you need:
 
-The site is plain HTML and CSS: no frameworks, no build step, nothing to install. You can edit everything in the browser. Open a file on GitHub and click the pencil icon, or press `.` on the repository page to open a full editor in your browser.
+- **Text:** `<h2>` for a heading, `<p>` for a paragraph, `<ul>` and `<li>` for bullets.
+- **Photo:** upload it to `media/`, then add `<img src="media/yourphoto.jpg" alt="what the photo shows" width="400">`.
+- **Video:** upload an `.mp4` to `media/`, then add `<video src="media/yourvideo.mp4" controls width="560"></video>`. The browser upload takes files up to 25 MB, about a minute of phone video. For a longer video, upload it to YouTube as **Unlisted**, click **Share** → **Embed**, and paste that code into the page.
 
-## Make it yours
+`style.css` sets the font and the page width.
 
-- [ ] Replace **Team Hover** everywhere it appears: the `<title>`, the header, and the footer on each page.
-- [ ] **index.html:** project name, one-sentence pitch, your best photo, the two summary bullets, the system steps, specs, and team.
-- [ ] **components.html:** one `<article class="component">` per component. To add one, copy a whole article and edit it; delete the ones you don't need. Update the table at the top to match.
-- [ ] **demo.html:** your final video, what the demo shows, build steps, code, results, and next steps.
-- [ ] **Videos:** each dashed placeholder has a comment right above it with the exact line to paste in. Upload `.mp4` files to `media/` (the browser upload takes files up to 25 MB, about a minute of phone video), or upload to YouTube as **Unlisted** and paste its **Share → Embed** code inside `<div class="video"> ... </div>`.
-- [ ] **Code on the page:** inside `<pre><code>`, write `<` as `&lt;`, `>` as `&gt;`, and `&` as `&amp;`, or the browser will treat your code as HTML.
-- [ ] Search every file for `EDIT` and `TODO` before you submit.
-- [ ] Delete example photos and code you aren't using from `media/` and `code/`.
-
-Want help from an AI model? Read the course guide [Using an LLM to adapt your project website](https://natrask.github.io/engr1050-fall2026/NewMaterial/FinalProject/llm_guide.html). It has copy-paste prompts that work with free models.
+Want help from an AI model? Read the course guide [Using an LLM to adapt your project website](https://natrask.github.io/engr1050-fall2026/NewMaterial/FinalProject/llm_guide.html).
 
 ## Before you publish
 
 - **Your site is public.** Anyone on the internet can see it. If you'd like to stay anonymous, list your group name only, like the example does, and check your photos and videos for faces, names, and screens with personal information.
 - Open every page on a phone and on a laptop. Check that every photo loads, every video plays, and every link works.
+- Delete the example photos and video you aren't using from `media/`.
 - Submit the link to your **live site** (the `github.io` address), not the repository.
 
 ## Credits
 
-Example photos and lab code: ENGR 1050, University of Pennsylvania. Fonts: [Inter](https://rsms.me/inter/) and [JetBrains Mono](https://www.jetbrains.com/lp/mono/) (SIL Open Font License), served by Google Fonts. Code highlighting: [Prism](https://prismjs.com/) (MIT License).
+Example photos: ENGR 1050, University of Pennsylvania.
